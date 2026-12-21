@@ -26,6 +26,12 @@ python3 shortlist.py --q "supply chain" --limit 10 > supply.csv
 
 Every row includes the creator’s name, profile URL, and topics. The API returns different fields depending on the search. LinkedIn results can include a LinkedIn URL and LinkedIn follower count. Broader searches can include platforms, a general follower count, the latest post date, and the number of items summarized. Blank cells mean the API returned no value.
 
+## Research sponsorships with an AI assistant
+
+Use the [B2B sponsorship shortlist skill](skills/b2b-sponsorship-shortlist/SKILL.md) with the public MCP server or HTTP API. It checks the publication behind a rate and keeps minimum spend separate from the cost per issue.
+
+Try asking your assistant to compare cybersecurity newsletters and podcasts for a $1,500 campaign aimed at identity engineers. Ask for one recent example from each publisher, a link to the rate card and the minimum amount you would have to spend.
+
 ## Check the sources
 
 Open the profile URL and read the original posts before you contact anyone. Topic matches tell you what a creator covers. Ask the creator who reads their work and what they charge today.
