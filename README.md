@@ -1,5 +1,9 @@
 # B2B creator shortlist
 
+[Compare two topics in your browser](https://timkeeeeeen.github.io/b2b-creator-shortlist/). See which LinkedIn creators cover both, filter by name, and download the results as a CSV. The demo counts matching creators. It cannot tell you how many followers they share.
+
+## Command line
+
 Search [B2B Influencers](https://b2binfluencer.marketing/) from your terminal and save the results as a CSV. You need Python 3.9 or later. The script uses the standard library and needs no API key.
 
 ## Find creators
